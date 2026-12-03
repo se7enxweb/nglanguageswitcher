@@ -11,3 +11,5 @@ extension mitigates that problem by generating correct full URLs to each siteacc
 ## Project page
 
 You can find the project page on [projects.ez.no](http://projects.ez.no/nglanguageswitcher)
+
+**Official status:** Officially Approved for Exponential 6.

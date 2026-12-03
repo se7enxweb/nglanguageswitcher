@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>Netgen Language Switcher</name>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
+        <status>approved</status>
         <copyright>Copyright (C) 2013 Netgen d.o.o.</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>http://projects.ez.no/nglanguageswitcher</info_url>

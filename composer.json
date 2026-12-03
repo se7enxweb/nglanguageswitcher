@@ -1,7 +1,7 @@
 {
     "name": "netgen/nglanguageswitcher",
     "description": "Netgen Language Switcher is an extension that provides another way of generating links for language switcher in eZ Publish",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -12,5 +12,8 @@
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "approved" }
     }
 }
