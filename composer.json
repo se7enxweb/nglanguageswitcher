@@ -1,6 +1,6 @@
 {
-    "name": "netgen/nglanguageswitcher",
-    "description": "Netgen Language Switcher is an extension that provides another way of generating links for language switcher in eZ Publish",
+    "name": "se7enxweb/nglanguageswitcher",
+    "description": "Generates direct language switcher links in Exponential instead of switchlanguage URLs.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
